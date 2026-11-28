@@ -1,0 +1,4083 @@
+{
+  "nodes": [
+    {
+      "id": "g0",
+      "type": "group",
+      "label": "Express Server & SQLite",
+      "x": 0,
+      "y": 0,
+      "width": 1760,
+      "height": 920,
+      "color": "1"
+    },
+    {
+      "id": "n_server_whatsapp_whatsappmanager_connect",
+      "type": "file",
+      "file": "dot-connect().md",
+      "x": 20,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_whatsapp_whatsappmanager_constructor",
+      "type": "file",
+      "file": "dot-constructor().md",
+      "x": 220,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_whatsapp_whatsappmanager_disconnect",
+      "type": "file",
+      "file": "dot-disconnect().md",
+      "x": 420,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_whatsapp_whatsappmanager_getstatus",
+      "type": "file",
+      "file": "dot-getStatus().md",
+      "x": 620,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_whatsapp_whatsappmanager_hassavedsession",
+      "type": "file",
+      "file": "dot-hasSavedSession().md",
+      "x": 820,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_whatsapp_whatsappmanager_logout",
+      "type": "file",
+      "file": "dot-logout().md",
+      "x": 1020,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_whatsapp_whatsappmanager_retrylog",
+      "type": "file",
+      "file": "dot-retryLog().md",
+      "x": 1220,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_whatsapp_whatsappmanager_sendandlog",
+      "type": "file",
+      "file": "dot-sendAndLog().md",
+      "x": 1420,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_whatsapp_whatsappmanager_senddirect",
+      "type": "file",
+      "file": "dot-sendDirect().md",
+      "x": 20,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_whatsapp_whatsappmanager_updatestatus",
+      "type": "file",
+      "file": "dot-updateStatus().md",
+      "x": 220,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_app_appdeps",
+      "type": "file",
+      "file": "AppDeps.md",
+      "x": 420,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_db_default_settings",
+      "type": "file",
+      "file": "DEFAULT_SETTINGS.md",
+      "x": 620,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_db_order_statuses",
+      "type": "file",
+      "file": "ORDER_STATUSES.md",
+      "x": 820,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_db_orderstatus",
+      "type": "file",
+      "file": "OrderStatus.md",
+      "x": 1020,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_db_paymentstatus",
+      "type": "file",
+      "file": "PaymentStatus.md",
+      "x": 1220,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_auth_sessionuser",
+      "type": "file",
+      "file": "SessionUser.md",
+      "x": 1420,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_whatsapp_waconnectionstate",
+      "type": "file",
+      "file": "WaConnectionState.md",
+      "x": 20,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_whatsapp_wasendresult",
+      "type": "file",
+      "file": "WaSendResult.md",
+      "x": 220,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_whatsapp_wastatussnapshot",
+      "type": "file",
+      "file": "WaStatusSnapshot.md",
+      "x": 420,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_whatsapp_whatsappmanager",
+      "type": "file",
+      "file": "WhatsAppManager.md",
+      "x": 620,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_index_app",
+      "type": "file",
+      "file": "app.md",
+      "x": 820,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_app_test",
+      "type": "file",
+      "file": "app.test.ts.md",
+      "x": 1020,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_app",
+      "type": "file",
+      "file": "app.ts.md",
+      "x": 1220,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_auth",
+      "type": "file",
+      "file": "auth.ts.md",
+      "x": 1420,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_app_buildordermessage",
+      "type": "file",
+      "file": "buildOrderMessage().md",
+      "x": 20,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_auth_clearsessioncookie",
+      "type": "file",
+      "file": "clearSessionCookie().md",
+      "x": 220,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_app_createapp",
+      "type": "file",
+      "file": "createApp().md",
+      "x": 420,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_db_createdatabase",
+      "type": "file",
+      "file": "createDatabase().md",
+      "x": 620,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_index_db",
+      "type": "file",
+      "file": "db.md",
+      "x": 820,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_db",
+      "type": "file",
+      "file": "db.ts.md",
+      "x": 1020,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_index_distdir",
+      "type": "file",
+      "file": "distDir.md",
+      "x": 1220,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_express",
+      "type": "file",
+      "file": "express.md",
+      "x": 1420,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_dependencies_express",
+      "type": "file",
+      "file": "express@5.1.0.md",
+      "x": 20,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_app_formatdatetimeid",
+      "type": "file",
+      "file": "formatDateTimeId().md",
+      "x": 220,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_app_formatrupiah",
+      "type": "file",
+      "file": "formatRupiah().md",
+      "x": 420,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_app_getpublicbaseurl",
+      "type": "file",
+      "file": "getPublicBaseUrl().md",
+      "x": 620,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_app_getsettingsmap",
+      "type": "file",
+      "file": "getSettingsMap().md",
+      "x": 820,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_auth_getuserfromrequest",
+      "type": "file",
+      "file": "getUserFromRequest().md",
+      "x": 1020,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_db_hashpassword",
+      "type": "file",
+      "file": "hashPassword().md",
+      "x": 1220,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_index",
+      "type": "file",
+      "file": "index.ts.md",
+      "x": 1420,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_auth_isdemomode",
+      "type": "file",
+      "file": "isDemoMode().md",
+      "x": 20,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_db_normalizephone",
+      "type": "file",
+      "file": "normalizePhone().md",
+      "x": 220,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_auth_parsecookies",
+      "type": "file",
+      "file": "parseCookies().md",
+      "x": 420,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_node_assert",
+      "type": "file",
+      "file": "ref_node_assert.md",
+      "x": 620,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_node_crypto",
+      "type": "file",
+      "file": "ref_node_crypto.md",
+      "x": 820,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_node_events",
+      "type": "file",
+      "file": "ref_node_events.md",
+      "x": 1020,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_node_fs",
+      "type": "file",
+      "file": "ref_node_fs.md",
+      "x": 1220,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_node_net",
+      "type": "file",
+      "file": "ref_node_net.md",
+      "x": 1420,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_node_path",
+      "type": "file",
+      "file": "ref_node_path.md",
+      "x": 20,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_node_sqlite",
+      "type": "file",
+      "file": "ref_node_sqlite.md",
+      "x": 220,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_node_test",
+      "type": "file",
+      "file": "ref_node_test.md",
+      "x": 420,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_whatsapp_renderwatemplate",
+      "type": "file",
+      "file": "renderWaTemplate().md",
+      "x": 620,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_auth_requireauth",
+      "type": "file",
+      "file": "requireAuth().md",
+      "x": 820,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_db_seeddemodata",
+      "type": "file",
+      "file": "seedDemoData().md",
+      "x": 1020,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_auth_setsessioncookie",
+      "type": "file",
+      "file": "setSessionCookie().md",
+      "x": 1220,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_auth_signsession",
+      "type": "file",
+      "file": "signSession().md",
+      "x": 1420,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_app_test_starttestserver",
+      "type": "file",
+      "file": "startTestServer().md",
+      "x": 20,
+      "y": 640,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_db_verifypassword",
+      "type": "file",
+      "file": "verifyPassword().md",
+      "x": 220,
+      "y": 640,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_auth_verifysession",
+      "type": "file",
+      "file": "verifySession().md",
+      "x": 420,
+      "y": 640,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_index_wa",
+      "type": "file",
+      "file": "wa.md",
+      "x": 620,
+      "y": 640,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_whatsapp",
+      "type": "file",
+      "file": "whatsapp.ts.md",
+      "x": 820,
+      "y": 640,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g1",
+      "type": "group",
+      "label": "NPM Packages & Dependencies",
+      "x": 1840,
+      "y": 0,
+      "width": 1540,
+      "height": 820,
+      "color": "2"
+    },
+    {
+      "id": "n_ref_tailwindcss_vite",
+      "type": "file",
+      "file": "@tailwindcssvite.md",
+      "x": 1860,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_devdependencies_tailwindcss_vite",
+      "type": "file",
+      "file": "@tailwindcssvite@4.1.7.md",
+      "x": 2060,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_types_express",
+      "type": "file",
+      "file": "@typesexpress.md",
+      "x": 2260,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_devdependencies_types_express",
+      "type": "file",
+      "file": "@typesexpress@5.0.1.md",
+      "x": 2460,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_types_node",
+      "type": "file",
+      "file": "@typesnode.md",
+      "x": 2660,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_devdependencies_types_node",
+      "type": "file",
+      "file": "@typesnode@22.15.0.md",
+      "x": 2860,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_types_qrcode",
+      "type": "file",
+      "file": "@typesqrcode.md",
+      "x": 3060,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_devdependencies_types_qrcode",
+      "type": "file",
+      "file": "@typesqrcode@1.5.5.md",
+      "x": 1860,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_types_react",
+      "type": "file",
+      "file": "@typesreact.md",
+      "x": 2060,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_types_react_dom",
+      "type": "file",
+      "file": "@typesreact-dom.md",
+      "x": 2260,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_devdependencies_types_react_dom",
+      "type": "file",
+      "file": "@typesreact-dom@19.1.2.md",
+      "x": 2460,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_devdependencies_types_react",
+      "type": "file",
+      "file": "@typesreact@19.1.2.md",
+      "x": 2660,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_vitejs_plugin_react",
+      "type": "file",
+      "file": "@vitejsplugin-react.md",
+      "x": 2860,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_devdependencies_vitejs_plugin_react",
+      "type": "file",
+      "file": "@vitejsplugin-react@4.4.1.md",
+      "x": 3060,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_whiskeysockets_baileys",
+      "type": "file",
+      "file": "@whiskeysocketsbaileys.md",
+      "x": 1860,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_dependencies_whiskeysockets_baileys",
+      "type": "file",
+      "file": "@whiskeysocketsbaileys@6.7.16.md",
+      "x": 2060,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_scripts_build",
+      "type": "file",
+      "file": "build.md",
+      "x": 2260,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_concurrently",
+      "type": "file",
+      "file": "concurrently.md",
+      "x": 2460,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_devdependencies_concurrently",
+      "type": "file",
+      "file": "concurrently@9.1.2.md",
+      "x": 2660,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_dependencies",
+      "type": "file",
+      "file": "dependencies.md",
+      "x": 2860,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_scripts_dev",
+      "type": "file",
+      "file": "dev.md",
+      "x": 3060,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_devdependencies",
+      "type": "file",
+      "file": "devDependencies.md",
+      "x": 1860,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_dependencies_lucide_react",
+      "type": "file",
+      "file": "lucide-react@0.511.0.md",
+      "x": 2060,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_name",
+      "type": "file",
+      "file": "name.md",
+      "x": 2260,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package",
+      "type": "file",
+      "file": "package.json.md",
+      "x": 2460,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_pino",
+      "type": "file",
+      "file": "pino.md",
+      "x": 2660,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_dependencies_pino",
+      "type": "file",
+      "file": "pino@9.6.0.md",
+      "x": 2860,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_private",
+      "type": "file",
+      "file": "private.md",
+      "x": 3060,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_qrcode",
+      "type": "file",
+      "file": "qrcode.md",
+      "x": 1860,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_dependencies_qrcode",
+      "type": "file",
+      "file": "qrcode@1.5.4.md",
+      "x": 2060,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_react_dom",
+      "type": "file",
+      "file": "react-dom.md",
+      "x": 2260,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_dependencies_react_dom",
+      "type": "file",
+      "file": "react-dom@19.1.0.md",
+      "x": 2460,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_dependencies_react_router_dom",
+      "type": "file",
+      "file": "react-router-dom@7.6.0.md",
+      "x": 2660,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_dependencies_react",
+      "type": "file",
+      "file": "react@19.1.0.md",
+      "x": 2860,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_scripts",
+      "type": "file",
+      "file": "scripts.md",
+      "x": 3060,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_scripts_start",
+      "type": "file",
+      "file": "start.md",
+      "x": 1860,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_tailwindcss",
+      "type": "file",
+      "file": "tailwindcss.md",
+      "x": 2060,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_devdependencies_tailwindcss",
+      "type": "file",
+      "file": "tailwindcss@4.1.7.md",
+      "x": 2260,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_scripts_test",
+      "type": "file",
+      "file": "test.md",
+      "x": 2460,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_tsx",
+      "type": "file",
+      "file": "tsx.md",
+      "x": 2660,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_devdependencies_tsx",
+      "type": "file",
+      "file": "tsx@4.19.4.md",
+      "x": 2860,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_type",
+      "type": "file",
+      "file": "type.md",
+      "x": 3060,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_typescript",
+      "type": "file",
+      "file": "typescript.md",
+      "x": 1860,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_devdependencies_typescript",
+      "type": "file",
+      "file": "typescript@5.8.3.md",
+      "x": 2060,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_version",
+      "type": "file",
+      "file": "version.md",
+      "x": 2260,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_vite",
+      "type": "file",
+      "file": "vite.md",
+      "x": 2460,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_vite_config",
+      "type": "file",
+      "file": "vite.config.ts.md",
+      "x": 2660,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_devdependencies_vite",
+      "type": "file",
+      "file": "vite@6.3.5.md",
+      "x": 2860,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g2",
+      "type": "group",
+      "label": "REST API & WhatsApp Bot",
+      "x": 3460,
+      "y": 0,
+      "width": 1540,
+      "height": 720,
+      "color": "3"
+    },
+    {
+      "id": "n_src_app_router",
+      "type": "file",
+      "file": "App BrowserRouter (notakode & ).md",
+      "x": 3480,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_app_auth_routes",
+      "type": "file",
+      "file": "Auth Endpoints (apiauth).md",
+      "x": 3680,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_app_authenticated_app",
+      "type": "file",
+      "file": "AuthenticatedApp Shell & EventSource Listener.md",
+      "x": 3880,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_client_config",
+      "type": "file",
+      "file": "Client TypeScript Configuration.md",
+      "x": 4080,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_app_customers_routes",
+      "type": "file",
+      "file": "Customers Endpoints (apicustomers).md",
+      "x": 4280,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_test_laundry_e2e_flow",
+      "type": "file",
+      "file": "E2E Cashier, Receipt, Ready Status & WA Log Test.md",
+      "x": 4480,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_index_bootstrap",
+      "type": "file",
+      "file": "Express Server Bootstrap & SPA Fallback.md",
+      "x": 4680,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_laundry_demo_scripts",
+      "type": "file",
+      "file": "NPM Scripts (dev, build, start, test).md",
+      "x": 3480,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_app_orders_routes",
+      "type": "file",
+      "file": "Orders Endpoints (apiorders).md",
+      "x": 3680,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_app_public_receipt_route",
+      "type": "file",
+      "file": "Public Receipt Endpoint (apipublicreceiptcode).md",
+      "x": 3880,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_main_tsx_mount",
+      "type": "file",
+      "file": "React DOM Root Mount.md",
+      "x": 4080,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_app_reports_route",
+      "type": "file",
+      "file": "Reports Summary Endpoint (apireportssummary).md",
+      "x": 4280,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_index_html_entrypoint",
+      "type": "file",
+      "file": "SPA HTML Entrypoint (root).md",
+      "x": 4480,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_db_customers_table",
+      "type": "file",
+      "file": "SQLite Table customers.md",
+      "x": 4680,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_db_order_items_table",
+      "type": "file",
+      "file": "SQLite Table order_items.md",
+      "x": 3480,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_db_orders_table",
+      "type": "file",
+      "file": "SQLite Table orders.md",
+      "x": 3680,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_db_services_table",
+      "type": "file",
+      "file": "SQLite Table services.md",
+      "x": 3880,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_db_settings_table",
+      "type": "file",
+      "file": "SQLite Table settings.md",
+      "x": 4080,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_db_users_table",
+      "type": "file",
+      "file": "SQLite Table users.md",
+      "x": 4280,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_db_wa_logs_table",
+      "type": "file",
+      "file": "SQLite Table wa_logs.md",
+      "x": 4480,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_server_config",
+      "type": "file",
+      "file": "Server TypeScript Configuration.md",
+      "x": 4680,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_app_services_routes",
+      "type": "file",
+      "file": "Services Endpoints (apiservices).md",
+      "x": 3480,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_auth_cookie_helpers",
+      "type": "file",
+      "file": "Session Cookie Helpers (laundry_session).md",
+      "x": 3680,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_app_settings_demo_routes",
+      "type": "file",
+      "file": "Settings & Demo Reset Endpoints (apisettings, apidemoreset).md",
+      "x": 3880,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_vite_config_api_proxy",
+      "type": "file",
+      "file": "Vite Dev Server & api Proxy.md",
+      "x": 4080,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_app_whatsapp_control_routes",
+      "type": "file",
+      "file": "WhatsApp Control & Logs Endpoints (apiwhatsapp).md",
+      "x": 4280,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_app_whatsapp_sse_route",
+      "type": "file",
+      "file": "WhatsApp Status SSE Endpoint (apiwhatsappevents).md",
+      "x": 4480,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_wa_manager_class",
+      "type": "file",
+      "file": "WhatsAppManager (Baileys EventEmitter).md",
+      "x": 4680,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_wa_manager_connect",
+      "type": "file",
+      "file": "WhatsAppManager.connect & Reconnect Lifecycle.md",
+      "x": 3480,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_wa_manager_retry_log",
+      "type": "file",
+      "file": "WhatsAppManager.retryLog.md",
+      "x": 3680,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_wa_manager_send_and_log",
+      "type": "file",
+      "file": "WhatsAppManager.sendAndLog & sendDirect.md",
+      "x": 3880,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_app_build_order_message",
+      "type": "file",
+      "file": "buildOrderMessage Helper.md",
+      "x": 4080,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_app_create_app",
+      "type": "file",
+      "file": "createApp Express Factory.md",
+      "x": 4280,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_db_create_database",
+      "type": "file",
+      "file": "createDatabase (SQLite WAL Setup).md",
+      "x": 4480,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_db_hash_verify_password",
+      "type": "file",
+      "file": "hashPassword & verifyPassword (scrypt).md",
+      "x": 4680,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_auth_is_demo_mode",
+      "type": "file",
+      "file": "isDemoMode Flag.md",
+      "x": 3480,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_db_normalize_phone",
+      "type": "file",
+      "file": "normalizePhone (62-Prefix Normalizer).md",
+      "x": 3680,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_wa_render_template",
+      "type": "file",
+      "file": "renderWaTemplate Interpolator.md",
+      "x": 3880,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_auth_require_auth",
+      "type": "file",
+      "file": "requireAuth Express Middleware.md",
+      "x": 4080,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_db_seed_demo_data",
+      "type": "file",
+      "file": "seedDemoData Transaction Seeder.md",
+      "x": 4280,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_server_auth_session_hmac",
+      "type": "file",
+      "file": "signSession & verifySession (HMAC-SHA256).md",
+      "x": 4480,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g3",
+      "type": "group",
+      "label": "UI Pages & API Flows",
+      "x": 5080,
+      "y": 0,
+      "width": 1540,
+      "height": 720,
+      "color": "4"
+    },
+    {
+      "id": "n_CashierPage_CashierPage",
+      "type": "file",
+      "file": "CashierPage.md",
+      "x": 5100,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_types_Customer",
+      "type": "file",
+      "file": "Customer Data Model.md",
+      "x": 5300,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_CustomersPage_CustomersPage",
+      "type": "file",
+      "file": "CustomersPage.md",
+      "x": 5500,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_DashboardPage_DashboardPage",
+      "type": "file",
+      "file": "DashboardPage.md",
+      "x": 5700,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_DashboardPage_advanceOrder",
+      "type": "file",
+      "file": "DashboardPage advanceOrder Action.md",
+      "x": 5900,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_api_orders_detail",
+      "type": "file",
+      "file": "GET apiordersid.md",
+      "x": 6100,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_api_public_receipt",
+      "type": "file",
+      "file": "GET apipublicreceiptkode.md",
+      "x": 6300,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_api_reports_summary",
+      "type": "file",
+      "file": "GET apireportssummary.md",
+      "x": 5100,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_api_settings",
+      "type": "file",
+      "file": "GETPATCH apisettings.md",
+      "x": 5300,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_api_customers",
+      "type": "file",
+      "file": "GETPOST apicustomers.md",
+      "x": 5500,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_api_orders_list_create",
+      "type": "file",
+      "file": "GETPOST apiorders.md",
+      "x": 5700,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_api_services",
+      "type": "file",
+      "file": "GETPOSTDELETE apiservices.md",
+      "x": 5900,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_Layout_Layout",
+      "type": "file",
+      "file": "Layout Shell & Navigation.md",
+      "x": 6100,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_LoginPage_LoginPage",
+      "type": "file",
+      "file": "LoginPage.md",
+      "x": 6300,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_types_Order",
+      "type": "file",
+      "file": "Order Data Model.md",
+      "x": 5100,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_OrderDetailModal_OrderDetailModal",
+      "type": "file",
+      "file": "OrderDetailModal.md",
+      "x": 5300,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_OrderDetailModal_changeStatus",
+      "type": "file",
+      "file": "OrderDetailModal changeStatus Action.md",
+      "x": 5500,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_OrderDetailModal_resendWa",
+      "type": "file",
+      "file": "OrderDetailModal resendWa Action.md",
+      "x": 5700,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_types_OrderStatus",
+      "type": "file",
+      "file": "OrderStatus State Machine & Constants.md",
+      "x": 5900,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_api_orders_status",
+      "type": "file",
+      "file": "PATCH apiordersidstatus.md",
+      "x": 6100,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_api_auth_demo_login",
+      "type": "file",
+      "file": "POST apiauthdemo-login.md",
+      "x": 6300,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_api_auth_login",
+      "type": "file",
+      "file": "POST apiauthlogin.md",
+      "x": 5100,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_api_demo_reset",
+      "type": "file",
+      "file": "POST apidemoreset.md",
+      "x": 5300,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_api_orders_resend_wa",
+      "type": "file",
+      "file": "POST apiordersidresend-wa.md",
+      "x": 5500,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_PublicReceiptPage_PublicReceiptPage",
+      "type": "file",
+      "file": "PublicReceiptPage.md",
+      "x": 5700,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_types_ReportSummary",
+      "type": "file",
+      "file": "ReportSummary Data Model.md",
+      "x": 5900,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ReportsPage_ReportsPage",
+      "type": "file",
+      "file": "ReportsPage.md",
+      "x": 6100,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_types_Service",
+      "type": "file",
+      "file": "Service Data Model.md",
+      "x": 6300,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ServicesPage_ServicesPage",
+      "type": "file",
+      "file": "ServicesPage.md",
+      "x": 5100,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_SettingsPage_SettingsPage",
+      "type": "file",
+      "file": "SettingsPage.md",
+      "x": 5300,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_SettingsPage_handleResetDemo",
+      "type": "file",
+      "file": "SettingsPage handleResetDemo Action.md",
+      "x": 5500,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_OrderDetailModal_thermalReceipt",
+      "type": "file",
+      "file": "Thermal 58mm Print Receipt.md",
+      "x": 5700,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_types_User",
+      "type": "file",
+      "file": "User Auth Model.md",
+      "x": 5900,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_types_WaLog",
+      "type": "file",
+      "file": "WaLog Data Model.md",
+      "x": 6100,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_types_WaStatusSnapshot",
+      "type": "file",
+      "file": "WaStatusSnapshot Real-Time State.md",
+      "x": 6300,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_api_whatsapp_bot",
+      "type": "file",
+      "file": "WhatsApp Bot API (apiwhatsapp).md",
+      "x": 5100,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_WhatsAppPage_WhatsAppPage",
+      "type": "file",
+      "file": "WhatsAppPage.md",
+      "x": 5300,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_WhatsAppPage_retryLog",
+      "type": "file",
+      "file": "WhatsAppPage retryLog Action.md",
+      "x": 5500,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_api_fetchClient",
+      "type": "file",
+      "file": "api() Cookie-Authenticated Fetch Client.md",
+      "x": 5700,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g4",
+      "type": "group",
+      "label": "React Shell & Navigation",
+      "x": 0,
+      "y": 1000,
+      "width": 1100,
+      "height": 520,
+      "color": "5"
+    },
+    {
+      "id": "n_src_app",
+      "type": "file",
+      "file": "App.tsx.md",
+      "x": 20,
+      "y": 1080,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_layout_layout",
+      "type": "file",
+      "file": "Layout().md",
+      "x": 220,
+      "y": 1080,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_layout",
+      "type": "file",
+      "file": "Layout.tsx.md",
+      "x": 420,
+      "y": 1080,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_layout_layoutprops",
+      "type": "file",
+      "file": "LayoutProps.md",
+      "x": 620,
+      "y": 1080,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pages_loginpage",
+      "type": "file",
+      "file": "LoginPage.tsx.md",
+      "x": 820,
+      "y": 1080,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pages_loginpage_loginpageprops",
+      "type": "file",
+      "file": "LoginPageProps.md",
+      "x": 20,
+      "y": 1160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_layout_nav_items",
+      "type": "file",
+      "file": "NAV_ITEMS.md",
+      "x": 220,
+      "y": 1160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pages_settingspage",
+      "type": "file",
+      "file": "SettingsPage.tsx.md",
+      "x": 420,
+      "y": 1160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pages_settingspage_settingspageprops",
+      "type": "file",
+      "file": "SettingsPageProps.md",
+      "x": 620,
+      "y": 1160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_types_user",
+      "type": "file",
+      "file": "User.md",
+      "x": 820,
+      "y": 1160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pages_settingspage_vars",
+      "type": "file",
+      "file": "VARS.md",
+      "x": 20,
+      "y": 1240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_types_wastatussnapshot",
+      "type": "file",
+      "file": "WaStatusSnapshot_1.md",
+      "x": 220,
+      "y": 1240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pages_whatsapppage",
+      "type": "file",
+      "file": "WhatsAppPage.tsx.md",
+      "x": 420,
+      "y": 1240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pages_whatsapppage_whatsapppageprops",
+      "type": "file",
+      "file": "WhatsAppPageProps.md",
+      "x": 620,
+      "y": 1240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_lucide_react",
+      "type": "file",
+      "file": "lucide-react.md",
+      "x": 820,
+      "y": 1240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_main",
+      "type": "file",
+      "file": "main.tsx.md",
+      "x": 20,
+      "y": 1320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_react",
+      "type": "file",
+      "file": "react.md",
+      "x": 220,
+      "y": 1320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_react_router_dom",
+      "type": "file",
+      "file": "react-router-dom.md",
+      "x": 420,
+      "y": 1320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_index",
+      "type": "file",
+      "file": "src_index.md",
+      "x": 620,
+      "y": 1320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g5",
+      "type": "group",
+      "label": "Order Types & Status Flow",
+      "x": 1840,
+      "y": 1000,
+      "width": 1100,
+      "height": 520,
+      "color": "6"
+    },
+    {
+      "id": "n_src_pages_dashboardpage",
+      "type": "file",
+      "file": "DashboardPage.tsx.md",
+      "x": 1860,
+      "y": 1080,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pages_dashboardpage_dashboardpageprops",
+      "type": "file",
+      "file": "DashboardPageProps.md",
+      "x": 2060,
+      "y": 1080,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_types_next_order_status",
+      "type": "file",
+      "file": "NEXT_ORDER_STATUS.md",
+      "x": 2260,
+      "y": 1080,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_types_order_statuses",
+      "type": "file",
+      "file": "ORDER_STATUSES_1.md",
+      "x": 2460,
+      "y": 1080,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_types_order",
+      "type": "file",
+      "file": "Order.md",
+      "x": 2660,
+      "y": 1080,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_orderdetailmodal",
+      "type": "file",
+      "file": "OrderDetailModal.tsx.md",
+      "x": 1860,
+      "y": 1160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_orderdetailmodal_orderdetailmodalprops",
+      "type": "file",
+      "file": "OrderDetailModalProps.md",
+      "x": 2060,
+      "y": 1160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_types_orderitem",
+      "type": "file",
+      "file": "OrderItem.md",
+      "x": 2260,
+      "y": 1160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_types_orderstatus",
+      "type": "file",
+      "file": "OrderStatus_1.md",
+      "x": 2460,
+      "y": 1160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_types_payment_badge_class",
+      "type": "file",
+      "file": "PAYMENT_BADGE_CLASS.md",
+      "x": 2660,
+      "y": 1160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_types_paymentstatus",
+      "type": "file",
+      "file": "PaymentStatus_1.md",
+      "x": 1860,
+      "y": 1240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pages_publicreceiptpage",
+      "type": "file",
+      "file": "PublicReceiptPage.tsx.md",
+      "x": 2060,
+      "y": 1240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pages_publicreceiptpage_publicreceiptresponse",
+      "type": "file",
+      "file": "PublicReceiptResponse.md",
+      "x": 2260,
+      "y": 1240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_types_reportsummary",
+      "type": "file",
+      "file": "ReportSummary.md",
+      "x": 2460,
+      "y": 1240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pages_reportspage",
+      "type": "file",
+      "file": "ReportsPage.tsx.md",
+      "x": 2660,
+      "y": 1240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_types_status_badge_class",
+      "type": "file",
+      "file": "STATUS_BADGE_CLASS.md",
+      "x": 1860,
+      "y": 1320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_types_walog",
+      "type": "file",
+      "file": "WaLog.md",
+      "x": 2060,
+      "y": 1320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_types_formatdatetime",
+      "type": "file",
+      "file": "formatDateTime().md",
+      "x": 2260,
+      "y": 1320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_types",
+      "type": "file",
+      "file": "types.ts.md",
+      "x": 2460,
+      "y": 1320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g6",
+      "type": "group",
+      "label": "API Client & Master Data",
+      "x": 3460,
+      "y": 1000,
+      "width": 880,
+      "height": 520,
+      "color": "1"
+    },
+    {
+      "id": "n_src_pages_cashierpage",
+      "type": "file",
+      "file": "CashierPage.tsx.md",
+      "x": 3480,
+      "y": 1080,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_types_customer",
+      "type": "file",
+      "file": "Customer.md",
+      "x": 3680,
+      "y": 1080,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pages_customerspage_customerspage",
+      "type": "file",
+      "file": "CustomersPage().md",
+      "x": 3880,
+      "y": 1080,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pages_customerspage",
+      "type": "file",
+      "file": "CustomersPage.tsx.md",
+      "x": 4080,
+      "y": 1080,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pages_cashierpage_draftitem",
+      "type": "file",
+      "file": "DraftItem.md",
+      "x": 3480,
+      "y": 1160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_types_service",
+      "type": "file",
+      "file": "Service.md",
+      "x": 3680,
+      "y": 1160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pages_servicespage_servicespage",
+      "type": "file",
+      "file": "ServicesPage().md",
+      "x": 3880,
+      "y": 1160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pages_servicespage",
+      "type": "file",
+      "file": "ServicesPage.tsx.md",
+      "x": 4080,
+      "y": 1160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_lib_api_api",
+      "type": "file",
+      "file": "api().md",
+      "x": 3480,
+      "y": 1240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_lib_api",
+      "type": "file",
+      "file": "api.ts.md",
+      "x": 3680,
+      "y": 1240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_types_formatrp",
+      "type": "file",
+      "file": "formatRp().md",
+      "x": 3880,
+      "y": 1240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pages_customerspage_customerspage_handleadd",
+      "type": "file",
+      "file": "handleAdd().md",
+      "x": 4080,
+      "y": 1240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pages_servicespage_servicespage_handleadd",
+      "type": "file",
+      "file": "handleAdd()_1.md",
+      "x": 3480,
+      "y": 1320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pages_servicespage_servicespage_handledeactivate",
+      "type": "file",
+      "file": "handleDeactivate().md",
+      "x": 3680,
+      "y": 1320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pages_customerspage_customerspage_load",
+      "type": "file",
+      "file": "load().md",
+      "x": 3880,
+      "y": 1320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pages_servicespage_servicespage_load",
+      "type": "file",
+      "file": "load()_2.md",
+      "x": 4080,
+      "y": 1320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g7",
+      "type": "group",
+      "label": "Server TypeScript Config",
+      "x": 5080,
+      "y": 1000,
+      "width": 880,
+      "height": 420,
+      "color": "2"
+    },
+    {
+      "id": "n_tsconfig_server_compileroptions",
+      "type": "file",
+      "file": "compilerOptions_1.md",
+      "x": 5100,
+      "y": 1080,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_server_compileroptions_esmoduleinterop",
+      "type": "file",
+      "file": "esModuleInterop.md",
+      "x": 5300,
+      "y": 1080,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_server_exclude",
+      "type": "file",
+      "file": "exclude.md",
+      "x": 5500,
+      "y": 1080,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_server_include",
+      "type": "file",
+      "file": "include_1.md",
+      "x": 5700,
+      "y": 1080,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_server_compileroptions_module",
+      "type": "file",
+      "file": "module_1.md",
+      "x": 5100,
+      "y": 1160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_server_compileroptions_moduleresolution",
+      "type": "file",
+      "file": "moduleResolution_1.md",
+      "x": 5300,
+      "y": 1160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_server_compileroptions_outdir",
+      "type": "file",
+      "file": "outDir.md",
+      "x": 5500,
+      "y": 1160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_server_compileroptions_rootdir",
+      "type": "file",
+      "file": "rootDir.md",
+      "x": 5700,
+      "y": 1160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_server_compileroptions_skiplibcheck",
+      "type": "file",
+      "file": "skipLibCheck_1.md",
+      "x": 5100,
+      "y": 1240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_server_compileroptions_strict",
+      "type": "file",
+      "file": "strict_1.md",
+      "x": 5300,
+      "y": 1240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_server_compileroptions_target",
+      "type": "file",
+      "file": "target_1.md",
+      "x": 5500,
+      "y": 1240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_server",
+      "type": "file",
+      "file": "tsconfig.server.json.md",
+      "x": 5700,
+      "y": 1240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g8",
+      "type": "group",
+      "label": "Client TypeScript Config",
+      "x": 0,
+      "y": 1600,
+      "width": 880,
+      "height": 420,
+      "color": "3"
+    },
+    {
+      "id": "n_tsconfig_compileroptions",
+      "type": "file",
+      "file": "compilerOptions.md",
+      "x": 20,
+      "y": 1680,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_include",
+      "type": "file",
+      "file": "include.md",
+      "x": 220,
+      "y": 1680,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions_jsx",
+      "type": "file",
+      "file": "jsx.md",
+      "x": 420,
+      "y": 1680,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions_module",
+      "type": "file",
+      "file": "module.md",
+      "x": 620,
+      "y": 1680,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions_moduleresolution",
+      "type": "file",
+      "file": "moduleResolution.md",
+      "x": 20,
+      "y": 1760,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions_noemit",
+      "type": "file",
+      "file": "noEmit.md",
+      "x": 220,
+      "y": 1760,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions_skiplibcheck",
+      "type": "file",
+      "file": "skipLibCheck.md",
+      "x": 420,
+      "y": 1760,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions_strict",
+      "type": "file",
+      "file": "strict.md",
+      "x": 620,
+      "y": 1760,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions_target",
+      "type": "file",
+      "file": "target.md",
+      "x": 20,
+      "y": 1840,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig",
+      "type": "file",
+      "file": "tsconfig.json.md",
+      "x": 220,
+      "y": 1840,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions_types",
+      "type": "file",
+      "file": "types.md",
+      "x": 420,
+      "y": 1840,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g9",
+      "type": "group",
+      "label": "Auth, Settings & Public Receipt",
+      "x": 1840,
+      "y": 1600,
+      "width": 880,
+      "height": 420,
+      "color": "4"
+    },
+    {
+      "id": "n_src_app_app",
+      "type": "file",
+      "file": "App().md",
+      "x": 1860,
+      "y": 1680,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_app_authenticatedapp",
+      "type": "file",
+      "file": "AuthenticatedApp().md",
+      "x": 2060,
+      "y": 1680,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pages_loginpage_loginpage",
+      "type": "file",
+      "file": "LoginPage().md",
+      "x": 2260,
+      "y": 1680,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pages_publicreceiptpage_publicreceiptpage",
+      "type": "file",
+      "file": "PublicReceiptPage().md",
+      "x": 2460,
+      "y": 1680,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pages_settingspage_settingspage",
+      "type": "file",
+      "file": "SettingsPage().md",
+      "x": 1860,
+      "y": 1760,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pages_loginpage_loginpage_handledemologin",
+      "type": "file",
+      "file": "handleDemoLogin().md",
+      "x": 2060,
+      "y": 1760,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_app_authenticatedapp_handlelogout",
+      "type": "file",
+      "file": "handleLogout().md",
+      "x": 2260,
+      "y": 1760,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pages_settingspage_settingspage_handleresetdemo",
+      "type": "file",
+      "file": "handleResetDemo().md",
+      "x": 2460,
+      "y": 1760,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pages_settingspage_settingspage_handlesave",
+      "type": "file",
+      "file": "handleSave().md",
+      "x": 1860,
+      "y": 1840,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pages_loginpage_loginpage_handlesubmit",
+      "type": "file",
+      "file": "handleSubmit()_1.md",
+      "x": 2060,
+      "y": 1840,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g10",
+      "type": "group",
+      "label": "Dashboard & Order Modal",
+      "x": 3460,
+      "y": 1600,
+      "width": 880,
+      "height": 420,
+      "color": "5"
+    },
+    {
+      "id": "n_src_pages_dashboardpage_dashboardpage",
+      "type": "file",
+      "file": "DashboardPage().md",
+      "x": 3480,
+      "y": 1680,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_orderdetailmodal_orderdetailmodal",
+      "type": "file",
+      "file": "OrderDetailModal().md",
+      "x": 3680,
+      "y": 1680,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pages_dashboardpage_dashboardpage_advanceorder",
+      "type": "file",
+      "file": "advanceOrder().md",
+      "x": 3880,
+      "y": 1680,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_orderdetailmodal_orderdetailmodal_changestatus",
+      "type": "file",
+      "file": "changeStatus().md",
+      "x": 4080,
+      "y": 1680,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_orderdetailmodal_orderdetailmodal_copylink",
+      "type": "file",
+      "file": "copyLink().md",
+      "x": 3480,
+      "y": 1760,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pages_dashboardpage_dashboardpage_loaddata",
+      "type": "file",
+      "file": "loadData().md",
+      "x": 3680,
+      "y": 1760,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_orderdetailmodal_orderdetailmodal_loaddetail",
+      "type": "file",
+      "file": "loadDetail().md",
+      "x": 3880,
+      "y": 1760,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_orderdetailmodal_orderdetailmodal_resendwa",
+      "type": "file",
+      "file": "resendWa().md",
+      "x": 4080,
+      "y": 1760,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_orderdetailmodal_orderdetailmodal_settlepayment",
+      "type": "file",
+      "file": "settlePayment().md",
+      "x": 3480,
+      "y": 1840,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pages_dashboardpage_dashboardpage_showtoast",
+      "type": "file",
+      "file": "showToast().md",
+      "x": 3680,
+      "y": 1840,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g11",
+      "type": "group",
+      "label": "WhatsApp Bot Controls",
+      "x": 5080,
+      "y": 1600,
+      "width": 660,
+      "height": 400,
+      "color": "6"
+    },
+    {
+      "id": "n_src_pages_whatsapppage_whatsapppage",
+      "type": "file",
+      "file": "WhatsAppPage().md",
+      "x": 5100,
+      "y": 1680,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pages_whatsapppage_whatsapppage_connectbot",
+      "type": "file",
+      "file": "connectBot().md",
+      "x": 5300,
+      "y": 1680,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pages_whatsapppage_whatsapppage_handletestsend",
+      "type": "file",
+      "file": "handleTestSend().md",
+      "x": 5500,
+      "y": 1680,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pages_whatsapppage_whatsapppage_loadlogs",
+      "type": "file",
+      "file": "loadLogs().md",
+      "x": 5100,
+      "y": 1760,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pages_whatsapppage_whatsapppage_logoutbot",
+      "type": "file",
+      "file": "logoutBot().md",
+      "x": 5300,
+      "y": 1760,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pages_whatsapppage_whatsapppage_retrylog",
+      "type": "file",
+      "file": "retryLog().md",
+      "x": 5500,
+      "y": 1760,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g12",
+      "type": "group",
+      "label": "Cashier Order Creation",
+      "x": 0,
+      "y": 2100,
+      "width": 660,
+      "height": 400,
+      "color": "1"
+    },
+    {
+      "id": "n_src_pages_cashierpage_cashierpage",
+      "type": "file",
+      "file": "CashierPage().md",
+      "x": 20,
+      "y": 2180,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pages_cashierpage_cashierpage_additemrow",
+      "type": "file",
+      "file": "addItemRow().md",
+      "x": 220,
+      "y": 2180,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pages_cashierpage_cashierpage_handlesubmit",
+      "type": "file",
+      "file": "handleSubmit().md",
+      "x": 420,
+      "y": 2180,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pages_cashierpage_cashierpage_removeitem",
+      "type": "file",
+      "file": "removeItem().md",
+      "x": 20,
+      "y": 2260,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pages_cashierpage_cashierpage_updateitem",
+      "type": "file",
+      "file": "updateItem().md",
+      "x": 220,
+      "y": 2260,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g13",
+      "type": "group",
+      "label": "Payment Settlement Endpoints",
+      "x": 1840,
+      "y": 2100,
+      "width": 600,
+      "height": 400,
+      "color": "2"
+    },
+    {
+      "id": "n_OrderDetailModal_settlePayment",
+      "type": "file",
+      "file": "OrderDetailModal settlePayment Action.md",
+      "x": 1860,
+      "y": 2180,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_api_orders_payment",
+      "type": "file",
+      "file": "PATCH apiordersidpayment.md",
+      "x": 2060,
+      "y": 2180,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ReportsPage_markPaid",
+      "type": "file",
+      "file": "ReportsPage markPaid Action.md",
+      "x": 1860,
+      "y": 2260,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g14",
+      "type": "group",
+      "label": "Financial Reports & Receivables",
+      "x": 3460,
+      "y": 2100,
+      "width": 600,
+      "height": 400,
+      "color": "3"
+    },
+    {
+      "id": "n_src_pages_reportspage_reportspage",
+      "type": "file",
+      "file": "ReportsPage().md",
+      "x": 3480,
+      "y": 2180,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pages_reportspage_reportspage_load",
+      "type": "file",
+      "file": "load()_1.md",
+      "x": 3680,
+      "y": 2180,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pages_reportspage_reportspage_markpaid",
+      "type": "file",
+      "file": "markPaid().md",
+      "x": 3480,
+      "y": 2260,
+      "width": 180,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "e_package_package_dependencies",
+      "fromNode": "n_package",
+      "toNode": "n_package_dependencies",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_package_devdependencies",
+      "fromNode": "n_package",
+      "toNode": "n_package_devdependencies",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_package_name",
+      "fromNode": "n_package",
+      "toNode": "n_package_name",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_package_private",
+      "fromNode": "n_package",
+      "toNode": "n_package_private",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_package_scripts",
+      "fromNode": "n_package",
+      "toNode": "n_package_scripts",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_package_type",
+      "fromNode": "n_package",
+      "toNode": "n_package_type",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_package_version",
+      "fromNode": "n_package",
+      "toNode": "n_package_version",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_ref_concurrently",
+      "fromNode": "n_package",
+      "toNode": "n_ref_concurrently",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_package_ref_express",
+      "fromNode": "n_package",
+      "toNode": "n_ref_express",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_package_ref_lucide_react",
+      "fromNode": "n_package",
+      "toNode": "n_ref_lucide_react",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_package_ref_pino",
+      "fromNode": "n_package",
+      "toNode": "n_ref_pino",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_package_ref_qrcode",
+      "fromNode": "n_package",
+      "toNode": "n_ref_qrcode",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_package_ref_react",
+      "fromNode": "n_package",
+      "toNode": "n_ref_react",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_package_ref_react_dom",
+      "fromNode": "n_package",
+      "toNode": "n_ref_react_dom",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_package_ref_react_router_dom",
+      "fromNode": "n_package",
+      "toNode": "n_ref_react_router_dom",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_package_ref_tailwindcss",
+      "fromNode": "n_package",
+      "toNode": "n_ref_tailwindcss",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_package_ref_tailwindcss_vite",
+      "fromNode": "n_package",
+      "toNode": "n_ref_tailwindcss_vite",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_package_ref_tsx",
+      "fromNode": "n_package",
+      "toNode": "n_ref_tsx",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_package_ref_types_express",
+      "fromNode": "n_package",
+      "toNode": "n_ref_types_express",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_package_ref_types_node",
+      "fromNode": "n_package",
+      "toNode": "n_ref_types_node",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_package_ref_types_qrcode",
+      "fromNode": "n_package",
+      "toNode": "n_ref_types_qrcode",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_package_ref_types_react",
+      "fromNode": "n_package",
+      "toNode": "n_ref_types_react",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_package_ref_types_react_dom",
+      "fromNode": "n_package",
+      "toNode": "n_ref_types_react_dom",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_package_ref_typescript",
+      "fromNode": "n_package",
+      "toNode": "n_ref_typescript",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_package_ref_vite",
+      "fromNode": "n_package",
+      "toNode": "n_ref_vite",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_package_ref_vitejs_plugin_react",
+      "fromNode": "n_package",
+      "toNode": "n_ref_vitejs_plugin_react",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_package_ref_whiskeysockets_baileys",
+      "fromNode": "n_package",
+      "toNode": "n_ref_whiskeysockets_baileys",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_package_scripts_package_scripts_build",
+      "fromNode": "n_package_scripts",
+      "toNode": "n_package_scripts_build",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_scripts_package_scripts_dev",
+      "fromNode": "n_package_scripts",
+      "toNode": "n_package_scripts_dev",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_scripts_package_scripts_start",
+      "fromNode": "n_package_scripts",
+      "toNode": "n_package_scripts_start",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_scripts_package_scripts_test",
+      "fromNode": "n_package_scripts",
+      "toNode": "n_package_scripts_test",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_dependencies_package_dependencies_express",
+      "fromNode": "n_package_dependencies",
+      "toNode": "n_package_dependencies_express",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_dependencies_package_dependencies_lucide_react",
+      "fromNode": "n_package_dependencies",
+      "toNode": "n_package_dependencies_lucide_react",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_dependencies_package_dependencies_pino",
+      "fromNode": "n_package_dependencies",
+      "toNode": "n_package_dependencies_pino",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_dependencies_package_dependencies_qrcode",
+      "fromNode": "n_package_dependencies",
+      "toNode": "n_package_dependencies_qrcode",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_dependencies_package_dependencies_react",
+      "fromNode": "n_package_dependencies",
+      "toNode": "n_package_dependencies_react",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_dependencies_package_dependencies_react_dom",
+      "fromNode": "n_package_dependencies",
+      "toNode": "n_package_dependencies_react_dom",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_dependencies_package_dependencies_react_router_dom",
+      "fromNode": "n_package_dependencies",
+      "toNode": "n_package_dependencies_react_router_dom",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_dependencies_package_dependencies_whiskeysockets_baileys",
+      "fromNode": "n_package_dependencies",
+      "toNode": "n_package_dependencies_whiskeysockets_baileys",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_dependencies_whiskeysockets_baileys_ref_whiskeysockets_baileys",
+      "fromNode": "n_package_dependencies_whiskeysockets_baileys",
+      "toNode": "n_ref_whiskeysockets_baileys",
+      "label": "declares [EXTRACTED]"
+    },
+    {
+      "id": "e_server_whatsapp_ref_whiskeysockets_baileys",
+      "fromNode": "n_server_whatsapp",
+      "toNode": "n_ref_whiskeysockets_baileys",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_package_dependencies_express_ref_express",
+      "fromNode": "n_package_dependencies_express",
+      "toNode": "n_ref_express",
+      "label": "declares [EXTRACTED]"
+    },
+    {
+      "id": "e_server_app_ref_express",
+      "fromNode": "n_server_app",
+      "toNode": "n_ref_express",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_server_auth_ref_express",
+      "fromNode": "n_server_auth",
+      "toNode": "n_ref_express",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_server_index_ref_express",
+      "fromNode": "n_server_index",
+      "toNode": "n_ref_express",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_package_dependencies_lucide_react_ref_lucide_react",
+      "fromNode": "n_package_dependencies_lucide_react",
+      "toNode": "n_ref_lucide_react",
+      "label": "declares [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_layout_ref_lucide_react",
+      "fromNode": "n_src_components_layout",
+      "toNode": "n_ref_lucide_react",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_orderdetailmodal_ref_lucide_react",
+      "fromNode": "n_src_components_orderdetailmodal",
+      "toNode": "n_ref_lucide_react",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_pages_cashierpage_ref_lucide_react",
+      "fromNode": "n_src_pages_cashierpage",
+      "toNode": "n_ref_lucide_react",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_pages_customerspage_ref_lucide_react",
+      "fromNode": "n_src_pages_customerspage",
+      "toNode": "n_ref_lucide_react",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_pages_dashboardpage_ref_lucide_react",
+      "fromNode": "n_src_pages_dashboardpage",
+      "toNode": "n_ref_lucide_react",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_pages_loginpage_ref_lucide_react",
+      "fromNode": "n_src_pages_loginpage",
+      "toNode": "n_ref_lucide_react",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_pages_publicreceiptpage_ref_lucide_react",
+      "fromNode": "n_src_pages_publicreceiptpage",
+      "toNode": "n_ref_lucide_react",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_pages_servicespage_ref_lucide_react",
+      "fromNode": "n_src_pages_servicespage",
+      "toNode": "n_ref_lucide_react",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_pages_settingspage_ref_lucide_react",
+      "fromNode": "n_src_pages_settingspage",
+      "toNode": "n_ref_lucide_react",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_pages_whatsapppage_ref_lucide_react",
+      "fromNode": "n_src_pages_whatsapppage",
+      "toNode": "n_ref_lucide_react",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_package_dependencies_pino_ref_pino",
+      "fromNode": "n_package_dependencies_pino",
+      "toNode": "n_ref_pino",
+      "label": "declares [EXTRACTED]"
+    },
+    {
+      "id": "e_server_whatsapp_ref_pino",
+      "fromNode": "n_server_whatsapp",
+      "toNode": "n_ref_pino",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_package_dependencies_qrcode_ref_qrcode",
+      "fromNode": "n_package_dependencies_qrcode",
+      "toNode": "n_ref_qrcode",
+      "label": "declares [EXTRACTED]"
+    },
+    {
+      "id": "e_server_whatsapp_ref_qrcode",
+      "fromNode": "n_server_whatsapp",
+      "toNode": "n_ref_qrcode",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_package_dependencies_react_ref_react",
+      "fromNode": "n_package_dependencies_react",
+      "toNode": "n_ref_react",
+      "label": "declares [EXTRACTED]"
+    },
+    {
+      "id": "e_src_app_ref_react",
+      "fromNode": "n_src_app",
+      "toNode": "n_ref_react",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_layout_ref_react",
+      "fromNode": "n_src_components_layout",
+      "toNode": "n_ref_react",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_orderdetailmodal_ref_react",
+      "fromNode": "n_src_components_orderdetailmodal",
+      "toNode": "n_ref_react",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_main_ref_react",
+      "fromNode": "n_src_main",
+      "toNode": "n_ref_react",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_pages_cashierpage_ref_react",
+      "fromNode": "n_src_pages_cashierpage",
+      "toNode": "n_ref_react",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_pages_customerspage_ref_react",
+      "fromNode": "n_src_pages_customerspage",
+      "toNode": "n_ref_react",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_pages_dashboardpage_ref_react",
+      "fromNode": "n_src_pages_dashboardpage",
+      "toNode": "n_ref_react",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_pages_loginpage_ref_react",
+      "fromNode": "n_src_pages_loginpage",
+      "toNode": "n_ref_react",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_pages_publicreceiptpage_ref_react",
+      "fromNode": "n_src_pages_publicreceiptpage",
+      "toNode": "n_ref_react",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_pages_reportspage_ref_react",
+      "fromNode": "n_src_pages_reportspage",
+      "toNode": "n_ref_react",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_pages_servicespage_ref_react",
+      "fromNode": "n_src_pages_servicespage",
+      "toNode": "n_ref_react",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_pages_settingspage_ref_react",
+      "fromNode": "n_src_pages_settingspage",
+      "toNode": "n_ref_react",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_pages_whatsapppage_ref_react",
+      "fromNode": "n_src_pages_whatsapppage",
+      "toNode": "n_ref_react",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_package_dependencies_react_dom_ref_react_dom",
+      "fromNode": "n_package_dependencies_react_dom",
+      "toNode": "n_ref_react_dom",
+      "label": "declares [EXTRACTED]"
+    },
+    {
+      "id": "e_src_main_ref_react_dom",
+      "fromNode": "n_src_main",
+      "toNode": "n_ref_react_dom",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_package_dependencies_react_router_dom_ref_react_router_dom",
+      "fromNode": "n_package_dependencies_react_router_dom",
+      "toNode": "n_ref_react_router_dom",
+      "label": "declares [EXTRACTED]"
+    },
+    {
+      "id": "e_src_app_ref_react_router_dom",
+      "fromNode": "n_src_app",
+      "toNode": "n_ref_react_router_dom",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_layout_ref_react_router_dom",
+      "fromNode": "n_src_components_layout",
+      "toNode": "n_ref_react_router_dom",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_pages_cashierpage_ref_react_router_dom",
+      "fromNode": "n_src_pages_cashierpage",
+      "toNode": "n_ref_react_router_dom",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_pages_dashboardpage_ref_react_router_dom",
+      "fromNode": "n_src_pages_dashboardpage",
+      "toNode": "n_ref_react_router_dom",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_pages_publicreceiptpage_ref_react_router_dom",
+      "fromNode": "n_src_pages_publicreceiptpage",
+      "toNode": "n_ref_react_router_dom",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_package_devdependencies_package_devdependencies_concurrently",
+      "fromNode": "n_package_devdependencies",
+      "toNode": "n_package_devdependencies_concurrently",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_devdependencies_package_devdependencies_tailwindcss",
+      "fromNode": "n_package_devdependencies",
+      "toNode": "n_package_devdependencies_tailwindcss",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_devdependencies_package_devdependencies_tailwindcss_vite",
+      "fromNode": "n_package_devdependencies",
+      "toNode": "n_package_devdependencies_tailwindcss_vite",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_devdependencies_package_devdependencies_tsx",
+      "fromNode": "n_package_devdependencies",
+      "toNode": "n_package_devdependencies_tsx",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_devdependencies_package_devdependencies_types_express",
+      "fromNode": "n_package_devdependencies",
+      "toNode": "n_package_devdependencies_types_express",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_devdependencies_package_devdependencies_types_node",
+      "fromNode": "n_package_devdependencies",
+      "toNode": "n_package_devdependencies_types_node",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_devdependencies_package_devdependencies_types_qrcode",
+      "fromNode": "n_package_devdependencies",
+      "toNode": "n_package_devdependencies_types_qrcode",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_devdependencies_package_devdependencies_types_react",
+      "fromNode": "n_package_devdependencies",
+      "toNode": "n_package_devdependencies_types_react",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_devdependencies_package_devdependencies_types_react_dom",
+      "fromNode": "n_package_devdependencies",
+      "toNode": "n_package_devdependencies_types_react_dom",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_devdependencies_package_devdependencies_typescript",
+      "fromNode": "n_package_devdependencies",
+      "toNode": "n_package_devdependencies_typescript",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_devdependencies_package_devdependencies_vite",
+      "fromNode": "n_package_devdependencies",
+      "toNode": "n_package_devdependencies_vite",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_devdependencies_package_devdependencies_vitejs_plugin_react",
+      "fromNode": "n_package_devdependencies",
+      "toNode": "n_package_devdependencies_vitejs_plugin_react",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_devdependencies_tailwindcss_vite_ref_tailwindcss_vite",
+      "fromNode": "n_package_devdependencies_tailwindcss_vite",
+      "toNode": "n_ref_tailwindcss_vite",
+      "label": "declares [EXTRACTED]"
+    },
+    {
+      "id": "e_vite_config_ref_tailwindcss_vite",
+      "fromNode": "n_vite_config",
+      "toNode": "n_ref_tailwindcss_vite",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_package_devdependencies_types_express_ref_types_express",
+      "fromNode": "n_package_devdependencies_types_express",
+      "toNode": "n_ref_types_express",
+      "label": "declares [EXTRACTED]"
+    },
+    {
+      "id": "e_package_devdependencies_types_node_ref_types_node",
+      "fromNode": "n_package_devdependencies_types_node",
+      "toNode": "n_ref_types_node",
+      "label": "declares [EXTRACTED]"
+    },
+    {
+      "id": "e_package_devdependencies_types_qrcode_ref_types_qrcode",
+      "fromNode": "n_package_devdependencies_types_qrcode",
+      "toNode": "n_ref_types_qrcode",
+      "label": "declares [EXTRACTED]"
+    },
+    {
+      "id": "e_package_devdependencies_types_react_ref_types_react",
+      "fromNode": "n_package_devdependencies_types_react",
+      "toNode": "n_ref_types_react",
+      "label": "declares [EXTRACTED]"
+    },
+    {
+      "id": "e_package_devdependencies_types_react_dom_ref_types_react_dom",
+      "fromNode": "n_package_devdependencies_types_react_dom",
+      "toNode": "n_ref_types_react_dom",
+      "label": "declares [EXTRACTED]"
+    },
+    {
+      "id": "e_package_devdependencies_vitejs_plugin_react_ref_vitejs_plugin_react",
+      "fromNode": "n_package_devdependencies_vitejs_plugin_react",
+      "toNode": "n_ref_vitejs_plugin_react",
+      "label": "declares [EXTRACTED]"
+    },
+    {
+      "id": "e_vite_config_ref_vitejs_plugin_react",
+      "fromNode": "n_vite_config",
+      "toNode": "n_ref_vitejs_plugin_react",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_package_devdependencies_concurrently_ref_concurrently",
+      "fromNode": "n_package_devdependencies_concurrently",
+      "toNode": "n_ref_concurrently",
+      "label": "declares [EXTRACTED]"
+    },
+    {
+      "id": "e_package_devdependencies_tailwindcss_ref_tailwindcss",
+      "fromNode": "n_package_devdependencies_tailwindcss",
+      "toNode": "n_ref_tailwindcss",
+      "label": "declares [EXTRACTED]"
+    },
+    {
+      "id": "e_package_devdependencies_tsx_ref_tsx",
+      "fromNode": "n_package_devdependencies_tsx",
+      "toNode": "n_ref_tsx",
+      "label": "declares [EXTRACTED]"
+    },
+    {
+      "id": "e_package_devdependencies_typescript_ref_typescript",
+      "fromNode": "n_package_devdependencies_typescript",
+      "toNode": "n_ref_typescript",
+      "label": "declares [EXTRACTED]"
+    },
+    {
+      "id": "e_package_devdependencies_vite_ref_vite",
+      "fromNode": "n_package_devdependencies_vite",
+      "toNode": "n_ref_vite",
+      "label": "declares [EXTRACTED]"
+    },
+    {
+      "id": "e_vite_config_ref_vite",
+      "fromNode": "n_vite_config",
+      "toNode": "n_ref_vite",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_server_app_test_ref_node_assert",
+      "fromNode": "n_server_app_test",
+      "toNode": "n_ref_node_assert",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_server_app_test_ref_node_net",
+      "fromNode": "n_server_app_test",
+      "toNode": "n_ref_node_net",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_server_app_test_ref_node_test",
+      "fromNode": "n_server_app_test",
+      "toNode": "n_ref_node_test",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_server_app_test_server_app",
+      "fromNode": "n_server_app_test",
+      "toNode": "n_server_app",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_server_app_test_server_app_createapp",
+      "fromNode": "n_server_app_test",
+      "toNode": "n_server_app_createapp",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_server_app_test_server_app_test_starttestserver",
+      "fromNode": "n_server_app_test",
+      "toNode": "n_server_app_test_starttestserver",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_server_app_test_server_db",
+      "fromNode": "n_server_app_test",
+      "toNode": "n_server_db",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_server_app_test_server_db_createdatabase",
+      "fromNode": "n_server_app_test",
+      "toNode": "n_server_db_createdatabase",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_server_app_test_server_whatsapp",
+      "fromNode": "n_server_app_test",
+      "toNode": "n_server_whatsapp",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_server_app_test_server_whatsapp_whatsappmanager",
+      "fromNode": "n_server_app_test",
+      "toNode": "n_server_whatsapp_whatsappmanager",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_server_app_test_starttestserver_server_app_createapp",
+      "fromNode": "n_server_app_test_starttestserver",
+      "toNode": "n_server_app_createapp",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_server_app_test_starttestserver_server_db_createdatabase",
+      "fromNode": "n_server_app_test_starttestserver",
+      "toNode": "n_server_db_createdatabase",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_server_app_test_starttestserver_server_whatsapp_whatsappmanager",
+      "fromNode": "n_server_app_test_starttestserver",
+      "toNode": "n_server_whatsapp_whatsappmanager",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_server_app_ref_node_sqlite",
+      "fromNode": "n_server_app",
+      "toNode": "n_ref_node_sqlite",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_server_app_server_app_appdeps",
+      "fromNode": "n_server_app",
+      "toNode": "n_server_app_appdeps",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_server_app_server_app_buildordermessage",
+      "fromNode": "n_server_app",
+      "toNode": "n_server_app_buildordermessage",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_server_app_server_app_createapp",
+      "fromNode": "n_server_app",
+      "toNode": "n_server_app_createapp",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_server_app_server_app_formatdatetimeid",
+      "fromNode": "n_server_app",
+      "toNode": "n_server_app_formatdatetimeid",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_server_app_server_app_formatrupiah",
+      "fromNode": "n_server_app",
+      "toNode": "n_server_app_formatrupiah",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_server_app_server_app_getpublicbaseurl",
+      "fromNode": "n_server_app",
+      "toNode": "n_server_app_getpublicbaseurl",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_server_app_server_app_getsettingsmap",
+      "fromNode": "n_server_app",
+      "toNode": "n_server_app_getsettingsmap",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_server_app_server_auth",
+      "fromNode": "n_server_app",
+      "toNode": "n_server_auth",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_server_app_server_auth_clearsessioncookie",
+      "fromNode": "n_server_app",
+      "toNode": "n_server_auth_clearsessioncookie",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_server_app_server_auth_getuserfromrequest",
+      "fromNode": "n_server_app",
+      "toNode": "n_server_auth_getuserfromrequest",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_server_app_server_auth_isdemomode",
+      "fromNode": "n_server_app",
+      "toNode": "n_server_auth_isdemomode",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_server_app_server_auth_requireauth",
+      "fromNode": "n_server_app",
+      "toNode": "n_server_auth_requireauth",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_server_app_server_auth_setsessioncookie",
+      "fromNode": "n_server_app",
+      "toNode": "n_server_auth_setsessioncookie",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_server_app_server_db",
+      "fromNode": "n_server_app",
+      "toNode": "n_server_db",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_server_app_server_db_normalizephone",
+      "fromNode": "n_server_app",
+      "toNode": "n_server_db_normalizephone",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_server_app_server_db_order_statuses",
+      "fromNode": "n_server_app",
+      "toNode": "n_server_db_order_statuses",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_server_app_server_db_orderstatus",
+      "fromNode": "n_server_app",
+      "toNode": "n_server_db_orderstatus",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_server_app_server_db_paymentstatus",
+      "fromNode": "n_server_app",
+      "toNode": "n_server_db_paymentstatus",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_server_app_server_db_seeddemodata",
+      "fromNode": "n_server_app",
+      "toNode": "n_server_db_seeddemodata",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_server_app_server_db_verifypassword",
+      "fromNode": "n_server_app",
+      "toNode": "n_server_db_verifypassword",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_server_app_server_whatsapp",
+      "fromNode": "n_server_app",
+      "toNode": "n_server_whatsapp",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_server_app_server_whatsapp_renderwatemplate",
+      "fromNode": "n_server_app",
+      "toNode": "n_server_whatsapp_renderwatemplate",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_server_app_server_whatsapp_wasendresult",
+      "fromNode": "n_server_app",
+      "toNode": "n_server_whatsapp_wasendresult",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_server_app_server_whatsapp_whatsappmanager",
+      "fromNode": "n_server_app",
+      "toNode": "n_server_whatsapp_whatsappmanager",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_server_index_server_app",
+      "fromNode": "n_server_index",
+      "toNode": "n_server_app",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_server_app_appdeps_server_whatsapp_whatsappmanager",
+      "fromNode": "n_server_app_appdeps",
+      "toNode": "n_server_whatsapp_whatsappmanager",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_server_app_buildordermessage_server_app_getsettingsmap",
+      "fromNode": "n_server_app_buildordermessage",
+      "toNode": "n_server_app_getsettingsmap",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_server_app_createapp_server_app_getsettingsmap",
+      "fromNode": "n_server_app_createapp",
+      "toNode": "n_server_app_getsettingsmap",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_server_app_createapp_server_app_getpublicbaseurl",
+      "fromNode": "n_server_app_createapp",
+      "toNode": "n_server_app_getpublicbaseurl",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_server_app_buildordermessage_server_app_formatrupiah",
+      "fromNode": "n_server_app_buildordermessage",
+      "toNode": "n_server_app_formatrupiah",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_server_app_buildordermessage_server_app_formatdatetimeid",
+      "fromNode": "n_server_app_buildordermessage",
+      "toNode": "n_server_app_formatdatetimeid",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_server_app_buildordermessage_server_whatsapp_renderwatemplate",
+      "fromNode": "n_server_app_buildordermessage",
+      "toNode": "n_server_whatsapp_renderwatemplate",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_server_app_createapp_server_app_buildordermessage",
+      "fromNode": "n_server_app_createapp",
+      "toNode": "n_server_app_buildordermessage",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_server_app_createapp_server_auth_clearsessioncookie",
+      "fromNode": "n_server_app_createapp",
+      "toNode": "n_server_auth_clearsessioncookie",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_server_app_createapp_server_auth_getuserfromrequest",
+      "fromNode": "n_server_app_createapp",
+      "toNode": "n_server_auth_getuserfromrequest",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_server_app_createapp_server_auth_isdemomode",
+      "fromNode": "n_server_app_createapp",
+      "toNode": "n_server_auth_isdemomode",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_server_app_createapp_server_auth_requireauth",
+      "fromNode": "n_server_app_createapp",
+      "toNode": "n_server_auth_requireauth",
+      "label": "indirect_call [INFERRED]"
+    },
+    {
+      "id": "e_server_app_createapp_server_auth_setsessioncookie",
+      "fromNode": "n_server_app_createapp",
+      "toNode": "n_server_auth_setsessioncookie",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_server_app_createapp_server_db_normalizephone",
+      "fromNode": "n_server_app_createapp",
+      "toNode": "n_server_db_normalizephone",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_server_app_createapp_server_db_seeddemodata",
+      "fromNode": "n_server_app_createapp",
+      "toNode": "n_server_db_seeddemodata",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_server_app_createapp_server_db_verifypassword",
+      "fromNode": "n_server_app_createapp",
+      "toNode": "n_server_db_verifypassword",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_server_index_server_app_createapp",
+      "fromNode": "n_server_index",
+      "toNode": "n_server_app_createapp",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_server_auth_ref_node_crypto",
+      "fromNode": "n_server_auth",
+      "toNode": "n_ref_node_crypto",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_server_auth_server_auth_clearsessioncookie",
+      "fromNode": "n_server_auth",
+      "toNode": "n_server_auth_clearsessioncookie",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_server_auth_server_auth_getuserfromrequest",
+      "fromNode": "n_server_auth",
+      "toNode": "n_server_auth_getuserfromrequest",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_server_auth_server_auth_isdemomode",
+      "fromNode": "n_server_auth",
+      "toNode": "n_server_auth_isdemomode",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_server_auth_server_auth_parsecookies",
+      "fromNode": "n_server_auth",
+      "toNode": "n_server_auth_parsecookies",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_server_auth_server_auth_requireauth",
+      "fromNode": "n_server_auth",
+      "toNode": "n_server_auth_requireauth",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_server_auth_server_auth_sessionuser",
+      "fromNode": "n_server_auth",
+      "toNode": "n_server_auth_sessionuser",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_server_auth_server_auth_setsessioncookie",
+      "fromNode": "n_server_auth",
+      "toNode": "n_server_auth_setsessioncookie",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_server_auth_server_auth_signsession",
+      "fromNode": "n_server_auth",
+      "toNode": "n_server_auth_signsession",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_server_auth_server_auth_verifysession",
+      "fromNode": "n_server_auth",
+      "toNode": "n_server_auth_verifysession",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_server_auth_setsessioncookie_server_auth_signsession",
+      "fromNode": "n_server_auth_setsessioncookie",
+      "toNode": "n_server_auth_signsession",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_server_auth_getuserfromrequest_server_auth_verifysession",
+      "fromNode": "n_server_auth_getuserfromrequest",
+      "toNode": "n_server_auth_verifysession",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_server_auth_getuserfromrequest_server_auth_parsecookies",
+      "fromNode": "n_server_auth_getuserfromrequest",
+      "toNode": "n_server_auth_parsecookies",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_server_auth_requireauth_server_auth_getuserfromrequest",
+      "fromNode": "n_server_auth_requireauth",
+      "toNode": "n_server_auth_getuserfromrequest",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_server_db_ref_node_crypto",
+      "fromNode": "n_server_db",
+      "toNode": "n_ref_node_crypto",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_server_db_ref_node_fs",
+      "fromNode": "n_server_db",
+      "toNode": "n_ref_node_fs",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_server_db_ref_node_path",
+      "fromNode": "n_server_db",
+      "toNode": "n_ref_node_path",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_server_db_ref_node_sqlite",
+      "fromNode": "n_server_db",
+      "toNode": "n_ref_node_sqlite",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_server_db_server_db_createdatabase",
+      "fromNode": "n_server_db",
+      "toNode": "n_server_db_createdatabase",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_server_db_server_db_default_settings",
+      "fromNode": "n_server_db",
+      "toNode": "n_server_db_default_settings",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_server_db_server_db_hashpassword",
+      "fromNode": "n_server_db",
+      "toNode": "n_server_db_hashpassword",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_server_db_server_db_normalizephone",
+      "fromNode": "n_server_db",
+      "toNode": "n_server_db_normalizephone",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_server_db_server_db_order_statuses",
+      "fromNode": "n_server_db",
+      "toNode": "n_server_db_order_statuses",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_server_db_server_db_orderstatus",
+      "fromNode": "n_server_db",
+      "toNode": "n_server_db_orderstatus",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_server_db_server_db_paymentstatus",
+      "fromNode": "n_server_db",
+      "toNode": "n_server_db_paymentstatus",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_server_db_server_db_seeddemodata",
+      "fromNode": "n_server_db",
+      "toNode": "n_server_db_seeddemodata",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_server_db_server_db_verifypassword",
+      "fromNode": "n_server_db",
+      "toNode": "n_server_db_verifypassword",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_server_index_server_db",
+      "fromNode": "n_server_index",
+      "toNode": "n_server_db",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_server_whatsapp_server_db",
+      "fromNode": "n_server_whatsapp",
+      "toNode": "n_server_db",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_server_db_seeddemodata_server_db_hashpassword",
+      "fromNode": "n_server_db_seeddemodata",
+      "toNode": "n_server_db_hashpassword",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_server_whatsapp_server_db_normalizephone",
+      "fromNode": "n_server_whatsapp",
+      "toNode": "n_server_db_normalizephone",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_server_whatsapp_whatsappmanager_sendandlog_server_db_normalizephone",
+      "fromNode": "n_server_whatsapp_whatsappmanager_sendandlog",
+      "toNode": "n_server_db_normalizephone",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_server_whatsapp_whatsappmanager_senddirect_server_db_normalizephone",
+      "fromNode": "n_server_whatsapp_whatsappmanager_senddirect",
+      "toNode": "n_server_db_normalizephone",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_server_db_createdatabase_server_db_seeddemodata",
+      "fromNode": "n_server_db_createdatabase",
+      "toNode": "n_server_db_seeddemodata",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_server_index_server_db_createdatabase",
+      "fromNode": "n_server_index",
+      "toNode": "n_server_db_createdatabase",
+      "label": "imports [EXTRACTED]"
+    }
+  ]
+}

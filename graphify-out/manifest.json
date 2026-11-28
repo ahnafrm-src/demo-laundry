@@ -1,0 +1,158 @@
+{
+  "E:\\HATI-HATI\\project\\laundry-demo\\package.json": {
+    "mtime": 1795696989.8881698,
+    "seen": 1795783237.6626155,
+    "ast_hash": "4dd000d2168bc47136269b031d1c03b9",
+    "semantic_hash": "4dd000d2168bc47136269b031d1c03b9"
+  },
+  "E:\\HATI-HATI\\project\\laundry-demo\\server\\app.test.ts": {
+    "mtime": 1795697489.6557984,
+    "seen": 1795783237.6626568,
+    "ast_hash": "fd35a3701cdbe286c8968ae386e72c37",
+    "semantic_hash": "fd35a3701cdbe286c8968ae386e72c37"
+  },
+  "E:\\HATI-HATI\\project\\laundry-demo\\server\\app.ts": {
+    "mtime": 1795697185.6154413,
+    "seen": 1795783237.6626782,
+    "ast_hash": "fc3406dc351f42b671421e9f6ac48e56",
+    "semantic_hash": "fc3406dc351f42b671421e9f6ac48e56"
+  },
+  "E:\\HATI-HATI\\project\\laundry-demo\\server\\auth.ts": {
+    "mtime": 1795697082.5206566,
+    "seen": 1795783237.662692,
+    "ast_hash": "00002d19b285d7dc839ed43c189173fe",
+    "semantic_hash": "00002d19b285d7dc839ed43c189173fe"
+  },
+  "E:\\HATI-HATI\\project\\laundry-demo\\server\\db.ts": {
+    "mtime": 1795697077.248521,
+    "seen": 1795783237.6627052,
+    "ast_hash": "30cdaff69ae12b8dbd90595ddf5be69c",
+    "semantic_hash": "30cdaff69ae12b8dbd90595ddf5be69c"
+  },
+  "E:\\HATI-HATI\\project\\laundry-demo\\server\\index.ts": {
+    "mtime": 1795697189.8127615,
+    "seen": 1795783237.662718,
+    "ast_hash": "646a7c0e5d15db65411e3dc8e92191ac",
+    "semantic_hash": "646a7c0e5d15db65411e3dc8e92191ac"
+  },
+  "E:\\HATI-HATI\\project\\laundry-demo\\server\\whatsapp.ts": {
+    "mtime": 1795697112.183423,
+    "seen": 1795783237.6627312,
+    "ast_hash": "d7cab4d58fc34a5740d4267eb3fce132",
+    "semantic_hash": "d7cab4d58fc34a5740d4267eb3fce132"
+  },
+  "E:\\HATI-HATI\\project\\laundry-demo\\src\\App.tsx": {
+    "mtime": 1795697480.62405,
+    "seen": 1795783237.662743,
+    "ast_hash": "6e400afd00d40d2918924f6f35d90744",
+    "semantic_hash": "6e400afd00d40d2918924f6f35d90744"
+  },
+  "E:\\HATI-HATI\\project\\laundry-demo\\src\\components\\Layout.tsx": {
+    "mtime": 1795697249.6090636,
+    "seen": 1795783237.6627562,
+    "ast_hash": "ff99216b6dabfb2083afc688e37ac07b",
+    "semantic_hash": "ff99216b6dabfb2083afc688e37ac07b"
+  },
+  "E:\\HATI-HATI\\project\\laundry-demo\\src\\components\\OrderDetailModal.tsx": {
+    "mtime": 1795697360.8329365,
+    "seen": 1795783237.6627681,
+    "ast_hash": "27c15a1790f32bdde87ffd765e43f570",
+    "semantic_hash": "27c15a1790f32bdde87ffd765e43f570"
+  },
+  "E:\\HATI-HATI\\project\\laundry-demo\\src\\lib\\api.ts": {
+    "mtime": 1795697246.5752082,
+    "seen": 1795783237.6627798,
+    "ast_hash": "19f30fbda59c188312d37e15acb2b966",
+    "semantic_hash": "19f30fbda59c188312d37e15acb2b966"
+  },
+  "E:\\HATI-HATI\\project\\laundry-demo\\src\\main.tsx": {
+    "mtime": 1795697486.6830714,
+    "seen": 1795783237.6627934,
+    "ast_hash": "ebe247e4a3ffc5f0b6c24b495d505aad",
+    "semantic_hash": "ebe247e4a3ffc5f0b6c24b495d505aad"
+  },
+  "E:\\HATI-HATI\\project\\laundry-demo\\src\\pages\\CashierPage.tsx": {
+    "mtime": 1795697366.4458306,
+    "seen": 1795783237.662805,
+    "ast_hash": "44bd0dfeba523f04deffb93a9fd97227",
+    "semantic_hash": "44bd0dfeba523f04deffb93a9fd97227"
+  },
+  "E:\\HATI-HATI\\project\\laundry-demo\\src\\pages\\CustomersPage.tsx": {
+    "mtime": 1795697432.5987713,
+    "seen": 1795783237.6628172,
+    "ast_hash": "211394b3d4b8ea8553fc16643b4e13c0",
+    "semantic_hash": "211394b3d4b8ea8553fc16643b4e13c0"
+  },
+  "E:\\HATI-HATI\\project\\laundry-demo\\src\\pages\\DashboardPage.tsx": {
+    "mtime": 1795697363.4801047,
+    "seen": 1795783237.6628287,
+    "ast_hash": "ff2aa685d0a2d08f13fc00ad6e2bd37f",
+    "semantic_hash": "ff2aa685d0a2d08f13fc00ad6e2bd37f"
+  },
+  "E:\\HATI-HATI\\project\\laundry-demo\\src\\pages\\LoginPage.tsx": {
+    "mtime": 1795697322.868049,
+    "seen": 1795783237.662841,
+    "ast_hash": "9c8859d9015e7c62458bfcc78cfe386c",
+    "semantic_hash": "9c8859d9015e7c62458bfcc78cfe386c"
+  },
+  "E:\\HATI-HATI\\project\\laundry-demo\\src\\pages\\PublicReceiptPage.tsx": {
+    "mtime": 1795697341.8033092,
+    "seen": 1795783237.6628523,
+    "ast_hash": "1a1d7cce7660a7266c5f53e9e2aa0b46",
+    "semantic_hash": "1a1d7cce7660a7266c5f53e9e2aa0b46"
+  },
+  "E:\\HATI-HATI\\project\\laundry-demo\\src\\pages\\ReportsPage.tsx": {
+    "mtime": 1795697434.7901883,
+    "seen": 1795783237.6628644,
+    "ast_hash": "a125cde9c719e911523ff7e0bb3ee5a2",
+    "semantic_hash": "a125cde9c719e911523ff7e0bb3ee5a2"
+  },
+  "E:\\HATI-HATI\\project\\laundry-demo\\src\\pages\\ServicesPage.tsx": {
+    "mtime": 1795697437.9498844,
+    "seen": 1795783237.6628764,
+    "ast_hash": "8ea73a9dae8f6c1fc28c4894fe20816a",
+    "semantic_hash": "8ea73a9dae8f6c1fc28c4894fe20816a"
+  },
+  "E:\\HATI-HATI\\project\\laundry-demo\\src\\pages\\SettingsPage.tsx": {
+    "mtime": 1795697446.4284427,
+    "seen": 1795783237.6628873,
+    "ast_hash": "4e8100c20ba544ec62b311868920ab12",
+    "semantic_hash": "4e8100c20ba544ec62b311868920ab12"
+  },
+  "E:\\HATI-HATI\\project\\laundry-demo\\src\\pages\\WhatsAppPage.tsx": {
+    "mtime": 1795697441.7222612,
+    "seen": 1795783237.662899,
+    "ast_hash": "cc8e916dbed100c9dc3e7344002d9ba4",
+    "semantic_hash": "cc8e916dbed100c9dc3e7344002d9ba4"
+  },
+  "E:\\HATI-HATI\\project\\laundry-demo\\src\\types.ts": {
+    "mtime": 1795697243.749403,
+    "seen": 1795783237.662911,
+    "ast_hash": "2128f084a6c11d978faec7fc1fc3a16b",
+    "semantic_hash": "2128f084a6c11d978faec7fc1fc3a16b"
+  },
+  "E:\\HATI-HATI\\project\\laundry-demo\\tsconfig.json": {
+    "mtime": 1795696974.0264854,
+    "seen": 1795783237.6629264,
+    "ast_hash": "9f12708f1c63e8905db01cead39fa200",
+    "semantic_hash": "9f12708f1c63e8905db01cead39fa200"
+  },
+  "E:\\HATI-HATI\\project\\laundry-demo\\tsconfig.server.json": {
+    "mtime": 1795696978.3035693,
+    "seen": 1795783237.6629384,
+    "ast_hash": "4279ccd527345aa34f2c97b72d7e8810",
+    "semantic_hash": "4279ccd527345aa34f2c97b72d7e8810"
+  },
+  "E:\\HATI-HATI\\project\\laundry-demo\\vite.config.ts": {
+    "mtime": 1795696980.0548267,
+    "seen": 1795783237.662951,
+    "ast_hash": "ae18f3aa6b7d8a4d57e0e6b2a5883f28",
+    "semantic_hash": "ae18f3aa6b7d8a4d57e0e6b2a5883f28"
+  },
+  "E:\\HATI-HATI\\project\\laundry-demo\\index.html": {
+    "mtime": 1795697008.7131045,
+    "seen": 1795783237.6629624,
+    "ast_hash": "6d4cbca649614d8f8b7856a63893159b",
+    "semantic_hash": "6d4cbca649614d8f8b7856a63893159b"
+  }
+}
