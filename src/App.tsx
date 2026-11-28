@@ -46,7 +46,18 @@ function AuthenticatedApp() {
         // ignore parse errors
       }
     };
-    return () => es.close();
+    // Polling fallback in case reverse proxy (cPanel Passenger / Vercel rewrite) buffers SSE
+    const pollId = window.setInterval(() => {
+      api<WaStatusSnapshot>('/api/whatsapp/status')
+        .then(setWaStatus)
+        .catch(() => {
+          // ignore transient poll errors
+        });
+    }, 3000);
+    return () => {
+      es.close();
+      window.clearInterval(pollId);
+    };
   }, [user]);
 
   async function handleLogout() {

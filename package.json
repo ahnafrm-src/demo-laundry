@@ -6,8 +6,12 @@
   "scripts": {
     "dev": "concurrently -k \"tsx watch server/index.ts\" \"vite\"",
     "build": "vite build && tsc -p tsconfig.server.json",
+    "build:server": "tsc -p tsconfig.server.json",
     "start": "node dist-server/index.js",
     "test": "tsx --test server/app.test.ts"
+  },
+  "engines": {
+    "node": ">=22.13.0"
   },
   "dependencies": {
     "@whiskeysockets/baileys": "^6.7.16",

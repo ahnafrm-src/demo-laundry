@@ -13,17 +13,21 @@ if (fs.existsSync(envFile) && typeof process.loadEnvFile === 'function') {
 
 assertProductionAuthConfig();
 
-const PORT = Number(process.env.PORT) || 3000;
+const PORT = process.env.PORT || 3000;
 const db = createDatabase();
 const wa = new WhatsAppManager(db);
 const app = createApp({ db, wa });
 
-// Serve built Vite SPA in production or whenever dist/ is built
+// Serve built Vite SPA in production when dist/ exists, otherwise expose API health root (split deploy)
 const distDir = path.join(process.cwd(), 'dist');
 if (process.env.NODE_ENV !== 'development' && fs.existsSync(distDir)) {
   app.use(express.static(distDir));
   app.get('/{*path}', (_req, res) => {
     res.sendFile(path.join(distDir, 'index.html'));
+  });
+} else {
+  app.get('/', (_req, res) => {
+    res.json({ ok: true, service: 'BersihKilat Laundry API' });
   });
 }
 
@@ -32,5 +36,5 @@ if (wa.hasSavedSession()) {
 }
 
 app.listen(PORT, () => {
-  console.log(`BersihKilat Laundry server berjalan di http://localhost:${PORT}`);
+  console.log(`BersihKilat Laundry server berjalan di port ${PORT}`);
 });
